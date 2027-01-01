@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hobby projects - Dmitrii Gaidarji</title>
+    <meta
+      name="description"
+      content="Hobby projects by Dmitrii Gaidarji: Captain Padel and thepdfreport.com."
+    />
+    <meta property="og:title" content="Hobby projects - Dmitrii Gaidarji" />
+    <meta
+      property="og:description"
+      content="Hobby projects by Dmitrii Gaidarji: Captain Padel and thepdfreport.com."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://gaidarji.com/img/profile.jpg" />
+    <meta
+      name="theme-color"
+      content="#ffffff"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#111817"
+      media="(prefers-color-scheme: dark)"
+    />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="/">Resume</a>
+      <a href="/projects.html" aria-current="page">Hobby projects</a>
+    </nav>
+
+    <header>
+      <img
+        class="photo"
+        src="/img/profile.jpg"
+        alt="Dmitrii Gaidarji"
+        width="600"
+        height="600"
+      />
+      <div>
+        <h1>Hobby projects</h1>
+        <p class="role">By Dmitrii Gaidarji</p>
+        <ul class="contacts">
+          <li>
+            <a href="mailto:dmitriigaidarji@gmail.com"
+              >dmitriigaidarji@gmail.com</a
+            >
+          </li>
+          <li>
+            <a href="https://wa.me/639065628315" target="_blank"
+              >WhatsApp +63 906 562 8315</a
+            >
+          </li>
+          <li><a href="https://t.me/itsdimag" target="_blank">Telegram</a></li>
+          <li>
+            <a href="https://linkedin.com/in/gaidarji" target="_blank"
+              >LinkedIn</a
+            >
+          </li>
+          <li>
+            <a href="https://github.com/dmitriigaidarji" target="_blank"
+              >GitHub</a
+            >
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <section class="list">
+        <article>
+          <p class="when">Sep 2026 &ndash; Present</p>
+          <div>
+            <h3>
+              <a href="https://captainpadel.app" target="_blank"
+                >Captain Padel</a
+              >
+            </h3>
+            <p class="what">Match recording and AI video analysis for padel</p>
+            <ul>
+              <li>
+                Runs at a four-court club: 4K cameras, instant replays from a
+                button at the court, and match analysis on request.
+              </li>
+              <li>
+                A computer vision pipeline turns single-camera match video into
+                player positions, poses, ball track, shots, and rallies. The
+                ball model is trained on the club's own footage; shot detection
+                precision went from 63% to 83% on a held-out test set.
+              </li>
+              <li>
+                The on-site recorder handles four 4K streams around the clock on
+                one small Linux PC, with signed remote updates, automatic
+                recovery, and alerts.
+              </li>
+              <li>
+                Players get a web app with email sign-in, an interactive rally
+                viewer, heat maps, and shareable match pages. Videos are
+                delivered through AWS S3 and CloudFront.
+              </li>
+            </ul>
+            <p class="tools">
+              Main tools: Python, PyTorch, OpenCV, FFmpeg, TypeScript, Bun,
+              Hono, PostgreSQL, AWS S3 / CloudFront, Linux
+            </p>
+          </div>
+        </article>
+        <article>
+          <p class="when">Jul 2026 &ndash; Present</p>
+          <div>
+            <h3>
+              <a href="https://thepdfreport.com" target="_blank"
+                >thepdfreport.com</a
+              >
+            </h3>
+            <p class="what">
+              Turns a long document into a one-page branded PDF
+            </p>
+            <ul>
+              <li>
+                Takes a PDF, DOCX, or PPTX, such as an annual report, and
+                returns a single A4 page with the key numbers, a summary, a
+                chart, and a table.
+              </li>
+              <li>
+                An LLM extracts the content, and each value keeps its source and
+                a confidence level in the preview.
+              </li>
+              <li>
+                Reads the brand colors from an uploaded logo and derives the
+                chart palette from them.
+              </li>
+              <li>
+                The browser preview and the printed PDF are rendered by the same
+                React components.
+              </li>
+              <li>
+                Includes accounts, private workspaces, batch uploads, and paid
+                plans.
+              </li>
+            </ul>
+            <p class="tools">
+              Main tools: TypeScript, Bun, Hono, React, D3.js, PostgreSQL,
+              Gemini API, Puppeteer, Paddle
+            </p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <script
+      async
+      src="https://eu.umami.is/script.js"
+      data-website-id="cade49d2-0406-40c2-bae9-c90bfc6da3d4"
+    ></script>
+  </body>
+</html>

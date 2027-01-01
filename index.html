@@ -1,203 +1,232 @@
 <!doctype html>
-<html class="no-js" lang="">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title></title>
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/compiled.css" />
-    <meta name="description" content="" />
-
-    <meta property="og:title" content="" />
-    <meta property="og:type" content="" />
-    <meta property="og:url" content="" />
-    <meta property="og:image" content="" />
-
+    <title>Dmitrii Gaidarji - Full Stack &amp; AI Developer</title>
+    <meta
+      name="description"
+      content="Full Stack Developer with a decade of experience building data-intensive applications, search, and AI document processing."
+    />
+    <meta
+      property="og:title"
+      content="Dmitrii Gaidarji - Full Stack &amp; AI Developer"
+    />
+    <meta
+      property="og:description"
+      content="Full Stack Developer with a decade of experience building data-intensive applications, search, and AI document processing."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://gaidarji.com/img/profile.jpg" />
+    <meta
+      name="theme-color"
+      content="#ffffff"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#111817"
+      media="(prefers-color-scheme: dark)"
+    />
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" href="/icon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="icon.png" />
-
-    <link rel="manifest" href="site.webmanifest" />
+    <link rel="apple-touch-icon" href="/icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..600&display=swap"
       rel="stylesheet"
     />
-    <meta name="theme-color" content="#fafafa" />
+    <link rel="stylesheet" href="/css/style.css" />
   </head>
-
   <body>
-    <div id="top-bar">
+    <nav>
+      <a href="/" aria-current="page">Resume</a>
+      <a href="/projects.html">Hobby projects</a>
+    </nav>
+
+    <header>
+      <img
+        class="photo"
+        src="/img/profile.jpg"
+        alt="Dmitrii Gaidarji"
+        width="600"
+        height="600"
+      />
       <div>
-        <img id="profile" alt="My Picture" src="img/profile.jpg" />
-      </div>
-      <div>
-        <p id="my-name">Dmitrii Gaidarji</p>
-        <p id="full-stack">Full Stack &amp; AI Developer</p>
-      </div>
-      <%= htmlWebpackPlugin.options.toptal %>
-    </div>
-    <div class="flex">
-      <div id="left-panel">
-        <div>
-          <p class="title">Contact Details</p>
-          <div class="links">
-            <a href="https://github.com/dmitriigaidarji" target="_blank"
-              ><i class="fa-brands fa-github"></i>dmitriigaidarji</a
+        <h1>Dmitrii Gaidarji</h1>
+        <p class="role">Full Stack &amp; AI Developer</p>
+        <p class="what">
+          Based in Moldova, GMT+2. Citizen of Romania and Moldova.
+        </p>
+        <ul class="contacts">
+          <li>
+            <a href="mailto:dmitriigaidarji@gmail.com"
+              >dmitriigaidarji@gmail.com</a
             >
-            <a href="mailto:dmitriigaidarji@gmail.com" target="_blank"
-              ><i class="fa-solid fa-envelope"></i>dmitriigaidarji@gmail.com</a
-            >
+          </li>
+          <li>
             <a href="https://wa.me/639065628315" target="_blank"
-              ><i class="fa-brands fa-whatsapp"></i>+63 906 562 8315</a
+              >WhatsApp +63 906 562 8315</a
             >
-            <a href="https://t.me/itsdimag" target="_blank"
-              ><i class="fa-brands fa-telegram"></i>Telegram</a
-            >
+          </li>
+          <li><a href="https://t.me/itsdimag" target="_blank">Telegram</a></li>
+          <li>
             <a href="https://linkedin.com/in/gaidarji" target="_blank"
-              ><i class="fa-brands fa-linkedin"></i>Linkedin</a
+              >LinkedIn</a
             >
-          </div>
-          <p class="title">Citizenship</p>
-          <p>
-            <img
-              src="https://upload.wikimedia.org/wikipedia/commons/7/73/Flag_of_Romania.svg"
-              alt="Romania"
-              class="flag"
-            />Romania
-          </p>
-          <p>
-            <img
-              src="https://upload.wikimedia.org/wikipedia/commons/2/27/Flag_of_Moldova.svg"
-              alt="Moldova"
-              class="flag"
-            />Moldova
-          </p>
-          <p class="title">Based In</p>
-          <p>Moldova. GMT+2</p>
-        </div>
+          </li>
+          <li>
+            <a href="https://github.com/dmitriigaidarji" target="_blank"
+              >GitHub</a
+            >
+          </li>
+        </ul>
+        <p class="hire">
+          <a
+            class="button"
+            href="https://www.toptal.com/developers/resume/dmitrii-gaidarji#BDQVWZ"
+            target="_blank"
+            >Hire me on Toptal</a
+          >
+          <span>Top 3% talent, vetted by Toptal</span>
+        </p>
       </div>
-      <div id="main-panel">
+    </header>
+
+    <main>
+      <section class="about">
+        <h2>About me</h2>
         <div>
-          <p class="title">About me</p>
-          <p>Full Stack Developer with a decade of experience building high-stakes, data-intensive applications for global organizations. I architect advanced search and discovery systems that combine the relational intelligence of Neo4j, the scale of Elasticsearch, and the semantic depth of LLM embeddings to turn massive datasets into navigable insights, paired with expert-level D3.js visualization skills. More recently I have been working on the AI and data side of that same problem: building document processing pipelines and AI models that classify, extract, and analyze information from unstructured sources such as contracts, invoices, schedules, and reports, so teams can act on data that was previously locked away in fragmented systems.</p>
+          <p>
+            Full Stack Developer with a decade of experience building
+            high-stakes, data-intensive applications for global organizations. I
+            architect advanced search and discovery systems that combine the
+            relational intelligence of Neo4j, the scale of Elasticsearch, and
+            the semantic depth of LLM embeddings to turn massive datasets into
+            navigable insights, paired with expert-level D3.js visualization
+            skills.
+          </p>
+          <p>
+            More recently I have been working on the AI and data side of that
+            same problem: building document processing pipelines and AI models
+            that classify, extract, and analyze information from unstructured
+            sources such as contracts, invoices, schedules, and reports, so
+            teams can act on data that was previously locked away in fragmented
+            systems.
+          </p>
         </div>
-        <div>
-          <p class="title">Work experience</p>
+      </section>
+
+      <section>
+        <h2>Work experience</h2>
+        <article>
+          <p class="when">Feb 2026 &ndash; Present</p>
           <div>
-            <p>
-              Company:
+            <h3>
               <a href="https://app.helloweaver.com/" target="_blank">Weaver</a>
-            </p>
-            <p>Feb 2026 - Present</p>
-            <p>Contract - AI / Data Analyst</p>
-            <div>
-              <ul>
-                <li>
-                  Building the intelligence layer of a construction platform for
-                  mission-critical projects, turning fragmented project data into
-                  structured insights that improve how teams manage risk,
-                  compliance, and delivery.
-                </li>
-                <li>
-                  Performed DCMA-based schedule analysis over data from Oracle
-                  Primavera P6, Procore, and Microsoft SharePoint, combining
-                  project controls expertise with machine learning techniques.
-                </li>
-                <li>
-                  Built pipelines to process large volumes of project documents
-                  and developed AI models to classify, extract, and analyze
-                  information from invoices, contracts, and safety records.
-                </li>
-              </ul>
-            </div>
-            <p>Main tools used:</p>
+            </h3>
+            <p class="what">Contract - AI / Data Analyst</p>
+            <ul>
+              <li>
+                Building the intelligence layer of a construction platform for
+                mission-critical projects, turning fragmented project data into
+                structured insights that improve how teams manage risk,
+                compliance, and delivery.
+              </li>
+              <li>
+                Performed DCMA-based schedule analysis over data from Oracle
+                Primavera P6, Procore, and Microsoft SharePoint, combining
+                project controls expertise with machine learning techniques.
+              </li>
+              <li>
+                Built pipelines to process large volumes of project documents
+                and developed AI models to classify, extract, and analyze
+                information from invoices, contracts, and safety records.
+              </li>
+            </ul>
             <p class="tools">
-              Oracle Primavera P6, Procore, Microsoft SharePoint, Python, LLMs
+              Main tools: Oracle Primavera P6, Procore, Microsoft SharePoint,
+              Python, LLMs
             </p>
           </div>
-          <div class="separator"></div>
+        </article>
+        <article>
+          <p class="when">Oct 2025 &ndash; Nov 2025</p>
           <div>
-            <p>Company: J. Bridge, LLC</p>
-            <p>Oct 2025 - Nov 2025</p>
-            <p>AI Integration / Fullstack Developer</p>
-            <div>
-              <ul>
-                <li>
-                  Engineered and automated document processing pipeline that
-                  synthesizes key insights from high-volume PDF and PPTX files
-                  into standardized, business-ready PDF reports.
-                </li>
-                <li>
-                  Integrated Zoho CRM APIs to automate the generation of
-                  accurate invoice reports, eliminating manual data entry and
-                  ensuring data consistency across financial workflows.
-                </li>
-                <li>
-                  Leveraged Power Automate to architect an intelligent
-                  email-parsing workflow that detects meeting requests and
-                  automatically synchronizes scheduling with business calendars.
-                </li>
-              </ul>
-            </div>
-            <p>Main tools used:</p>
-            <p class="tools">ChatGPT API, local LLMs, Zoho CRM API, Power Automate</p>
+            <h3>J. Bridge, LLC</h3>
+            <p class="what">AI Integration / Fullstack Developer</p>
+            <ul>
+              <li>
+                Engineered and automated document processing pipeline that
+                synthesizes key insights from high-volume PDF and PPTX files
+                into standardized, business-ready PDF reports.
+              </li>
+              <li>
+                Integrated Zoho CRM APIs to automate the generation of accurate
+                invoice reports, eliminating manual data entry and ensuring data
+                consistency across financial workflows.
+              </li>
+              <li>
+                Leveraged Power Automate to architect an intelligent
+                email-parsing workflow that detects meeting requests and
+                automatically synchronizes scheduling with business calendars.
+              </li>
+            </ul>
+            <p class="tools">
+              Main tools: ChatGPT API, local LLMs, Zoho CRM API, Power Automate
+            </p>
           </div>
-          <div class="separator"></div>
+        </article>
+        <article>
+          <p class="when">Jun 2025 &ndash; Jul 2025</p>
           <div>
-            <p>Company: Brokermate</p>
-            <p>Jun 2025 - July 2025</p>
-            <p>Consultancy - AI / Fullstack Developer</p>
-            <div>
-              <ul>
-                <li>
-                  Engineered a real-time Conversational Voice AI using VAPI to
-                  automate inbound/outbound call handling; implemented seamless
-                  Speech-to-Text (STT) transcription and LLM-driven response
-                  generation to deliver a natural voice assistant experience.
-                </li>
-              </ul>
-            </div>
-            <p>Main tools used:</p>
-            <p class="tools">ChatGPT API, local LLMs, VAPI, STT</p>
+            <h3>Brokermate</h3>
+            <p class="what">Consultancy - AI / Fullstack Developer</p>
+            <ul>
+              <li>
+                Engineered a real-time Conversational Voice AI using VAPI to
+                automate inbound/outbound call handling; implemented seamless
+                Speech-to-Text (STT) transcription and LLM-driven response
+                generation to deliver a natural voice assistant experience.
+              </li>
+            </ul>
+            <p class="tools">Main tools: ChatGPT API, local LLMs, VAPI, STT</p>
           </div>
-          <div class="separator"></div>
+        </article>
+        <article>
+          <p class="when">Mar 2025 &ndash; Jun 2025</p>
           <div>
-            <p>
-              Company:
+            <h3>
               <a href="https://lottiefiles.com/" target="_blank">LottieFiles</a>
-            </p>
-            <p>March 2025 - June 2025</p>
-            <p>Consultancy - Fullstack Developer</p>
-            <div>
-              <ul>
-                <li>
-                  Optimized PostgreSQL indices and EdgeDB queries to enhanced
-                  database performance and reduce query execution times.
-                </li>
-                <li>
-                  Conducted in-depth reviews of Honeycomb logs to identify
-                  bottlenecks and improve system reliability.
-                </li>
-                <li>
-                  Updated and enhanced Node.js codebase to improve functionality
-                  and maintainability.
-                </li>
-                <li>
-                  Implemented comprehensive tests to ensure code quality and
-                  system stability.
-                </li>
-              </ul>
-            </div>
+            </h3>
+            <p class="what">Consultancy - Fullstack Developer</p>
+            <ul>
+              <li>
+                Optimized PostgreSQL indices and EdgeDB queries to enhance
+                database performance and reduce query execution times.
+              </li>
+              <li>
+                Conducted in-depth reviews of Honeycomb logs to identify
+                bottlenecks and improve system reliability.
+              </li>
+              <li>
+                Updated and enhanced Node.js codebase to improve functionality
+                and maintainability.
+              </li>
+              <li>
+                Implemented comprehensive tests to ensure code quality and
+                system stability.
+              </li>
+            </ul>
           </div>
-          <div class="separator"></div>
+        </article>
+        <article>
+          <p class="when">2018&thinsp;&ndash;&thinsp;2024</p>
           <div>
-            <p>
-              Company: <a href="https://pfizer.com" target="_blank">Pfizer</a>
-            </p>
-            <p>2018 - 2024</p>
-            <p>
+            <h3><a href="https://pfizer.com" target="_blank">Pfizer</a></h3>
+            <p class="what">
               Employed through
               <a
                 href="https://www.toptal.com/resume/dmitrii-gaidarji#Employment"
@@ -205,42 +234,38 @@
                 >Toptal</a
               >
             </p>
-            <div>
-              <ul>
-                <li>
-                  Developed an app that monitors the manufacturing processes
-                  across the company's plants all over the world and projects
-                  their completion dates on an interactive timeline.
-                </li>
-                <li>
-                  Developed a Google-like search engine powered by Elasticsearch
-                  to index and display the internal company data.
-                </li>
-                <li>
-                  Developed a GraphQL Database API interface for a Neo4j
-                  database to be accessed by agents with different permission
-                  levels.
-                </li>
-                <li>
-                  Developed chart-type applications, such as pie charts and
-                  Sankey diagrams, to display complex graph data in an
-                  interactive one-way flow with filtering capabilities and
-                  animations.
-                </li>
-              </ul>
-            </div>
-            <p>Main tools used:</p>
+            <ul>
+              <li>
+                Developed an app that monitors the manufacturing processes
+                across the company's plants all over the world and projects
+                their completion dates on an interactive timeline.
+              </li>
+              <li>
+                Developed a Google-like search engine powered by Elasticsearch
+                to index and display the internal company data.
+              </li>
+              <li>
+                Developed a GraphQL Database API interface for a Neo4j database
+                to be accessed by agents with different permission levels.
+              </li>
+              <li>
+                Developed chart-type applications, such as pie charts and Sankey
+                diagrams, to display complex graph data in an interactive
+                one-way flow with filtering capabilities and animations.
+              </li>
+            </ul>
             <p class="tools">
-              Neo4j and Cypher, ElasticSearch, GraphQL with NodeJS, React, D3.JS
+              Main tools: Neo4j and Cypher, ElasticSearch, GraphQL with NodeJS,
+              React, D3.JS
             </p>
           </div>
-          <div class="separator"></div>
-          <p>
-            Company:
-            <a href="http://point-dume.com" target="_blank">Point Dume</a>
-          </p>
-          <p>2016 - 2018</p>
+        </article>
+        <article>
+          <p class="when">2016&thinsp;&ndash;&thinsp;2018</p>
           <div>
+            <h3>
+              <a href="http://point-dume.com" target="_blank">Point Dume</a>
+            </h3>
             <ul>
               <li>
                 Developed an interactive React-driven customer web portal for
@@ -255,23 +280,19 @@
                 Helped to organize hotspot certificate authentication using Java
                 EJBCA service.
               </li>
-
               <li>
                 Developed the full-stack using React, Django, Gunicorn, Nginx,
                 Redis, and MariaDB.
               </li>
             </ul>
-            <p>Main tools used:</p>
-            <p class="tools">Ansible, NGINX, Celery, Django, Docker</p>
+            <p class="tools">
+              Main tools: Ansible, NGINX, Celery, Django, Docker
+            </p>
           </div>
-        </div>
-      </div>
-    </div>
+        </article>
+      </section>
+    </main>
 
-    <script
-      src="https://kit.fontawesome.com/e0005983b7.js"
-      crossorigin="anonymous"
-    ></script>
     <script
       async
       src="https://eu.umami.is/script.js"

@@ -1,7 +1,13 @@
 const path = require("path");
 const HtmlWebpackPlugin = require("html-webpack-plugin");
-let fs = require("fs");
-const toptal = fs.readFileSync(__dirname + "/toptal.html");
+
+// minify: false keeps the published pages as readable as the files here
+const page = (name) =>
+  new HtmlWebpackPlugin({
+    template: `./${name}`,
+    filename: name,
+    minify: false,
+  });
 
 module.exports = {
   entry: {
@@ -12,10 +18,5 @@ module.exports = {
     clean: true,
     filename: "./js/app.js",
   },
-  plugins: [
-    new HtmlWebpackPlugin({
-      template: "./index.html",
-      toptal,
-    }),
-  ],
+  plugins: [page("index.html"), page("projects.html")],
 };
