@@ -18,5 +18,9 @@ module.exports = {
     clean: true,
     filename: "./js/app.js",
   },
-  plugins: [page("index.html"), page("projects.html")],
+  plugins: [
+    page("index.html"),
+    page("projects.html"),
+    page("court-replays.html"),
+  ],
 };

@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How I built a court replay system - Dmitrii Gaidarji</title>
+    <meta
+      name="description"
+      content="How I wired four padel courts with cameras and buttons, and built the replay and AI analysis system behind them."
+    />
+    <meta property="og:title" content="How I built a court replay system" />
+    <meta
+      property="og:description"
+      content="How I wired four padel courts with cameras and buttons, and built the replay and AI analysis system behind them."
+    />
+    <meta property="og:type" content="article" />
+    <meta
+      name="theme-color"
+      content="#ffffff"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#111817"
+      media="(prefers-color-scheme: dark)"
+    />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="/">Resume</a>
+      <a href="/projects.html" aria-current="true">Hobby projects</a>
+    </nav>
+
+    <header>
+      <p class="when">Sep 2026 &ndash; Present</p>
+      <div>
+        <h1>Court replays</h1>
+        <p class="role">
+          Four courts, 300 metres of cable and one small computer: how I built a
+          replay and AI analysis system for a padel club
+        </p>
+      </div>
+    </header>
+
+    <main>
+      <section class="row">
+        <h2>The idea</h2>
+        <div>
+          <p>
+            I play padel. In September 2026 I started filming my matches on a
+            phone and writing software that cuts the video into rallies.
+          </p>
+          <p>
+            A phone films one match. I wanted every match on every court,
+            without anybody setting anything up. So the next step was hardware.
+          </p>
+        </div>
+      </section>
+
+      <section class="row">
+        <h2>First version</h2>
+        <div>
+          <p>
+            In early November I tested the idea with an iPhone as the camera and
+            my own PC as the recorder. To save a replay, you waved at the camera
+            or held both hands up.
+          </p>
+          <p>
+            It didn't work in a real match. I waved, and nothing was saved: the
+            players are small in the picture, and a raised hand is usually a
+            smash. I dropped the gestures and ordered physical buttons.
+          </p>
+        </div>
+      </section>
+
+      <section class="row">
+        <h2>The installation</h2>
+        <div>
+          <p>
+            I installed all the hardware at the club myself. It started with
+            four cameras, a 300-metre roll of outdoor network cable, a bag of
+            connectors, a crimping tool and a set of pole mounts.
+          </p>
+          <p>
+            Each court has one 4K camera, high behind the back wall. A single
+            cable brings it power and carries the video back. All four cables
+            end in a small switch next to the recorder.
+          </p>
+          <p>
+            The recorder is a mini PC with no screen or keyboard. I prepared it
+            at home: Ubuntu, the recording app, the drive and the buttons, all
+            tested before it went to the club. It has been running there since
+            December.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>The scheme</h2>
+        <figure class="wide">
+          <div
+            tabindex="0"
+            role="region"
+            aria-label="The scheme, scrolls sideways on small screens"
+          >
+            <img
+              src="/img/court-replays-scheme.svg"
+              alt="Scheme of the club: a camera and a green replay button on each of four courts. The cameras are wired to a switch, the switch to the recorder, and the recorder to a recordings drive and the router. A radio stick hears the buttons. A clock and the players' phones are on Wi-Fi."
+              width="1885"
+              height="1161"
+            />
+          </div>
+          <figcaption>
+            Everything at the club and how it connects.
+            <a href="/img/court-replays-scheme.svg" target="_blank"
+              >Open it full size</a
+            >
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="row">
+        <h2>One press of a button</h2>
+        <div>
+          <ol>
+            <li>
+              A player presses the green button at the court. It runs on a coin
+              cell and talks over Zigbee, a low-power radio.
+            </li>
+            <li>
+              The camera on that court beeps, so everybody knows it's saved.
+            </li>
+            <li>
+              The recorder takes the last two minutes from the drive and finds
+              the last rally in them.
+            </li>
+            <li>
+              The player scans the QR code at the court and watches it on their
+              phone.
+            </li>
+            <li>
+              After the game, all the saved rallies are joined into one video
+              and put online for the players.
+            </li>
+          </ol>
+          <p>
+            Replays work over the club's own Wi-Fi, so they don't depend on the
+            internet connection.
+          </p>
+        </div>
+      </section>
+
+      <section class="row">
+        <h2>The analysis</h2>
+        <div>
+          <p>
+            A player can ask for an analysis of the whole match. The video then
+            goes to my PC at home, where a graphics card works on a 90-minute
+            match for about an hour.
+          </p>
+          <p>
+            The software finds the court lines and turns the picture into metres
+            on the floor. Then it follows the four players, their body poses,
+            the rackets and the ball, and works out the shots and rallies. The
+            ball model is trained on footage from these same cameras, in hard
+            sun by day and under floodlights at night.
+          </p>
+          <p>
+            The player gets a page with every rally, a live map of the court, a
+            heat map, and the moments worth looking at again.
+          </p>
+        </div>
+      </section>
+
+      <section class="row">
+        <h2>What broke</h2>
+        <div>
+          <dl>
+            <dt>A full drive with space left</dt>
+            <dd>
+              One day all four courts stopped recording with 2.8 TB free. I was
+              saving video in two-second files, and the drive had run out of
+              room for file names, not for video. The files are six seconds long
+              now.
+            </dd>
+            <dt>Power cuts</dt>
+            <dd>
+              The recorder usually starts again by itself. The case of the drive
+              doesn't: its power button is electronic, so after every cut
+              somebody has to press it. The system tells me on Telegram when
+              that happens.
+            </dd>
+            <dt>Wi-Fi</dt>
+            <dd>
+              The recorder's Wi-Fi once died while it still said "connected",
+              and the buttons went silent with it. Everything that matters is on
+              a cable since then.
+            </dd>
+            <dt>Cameras that restarted mid-game</dt>
+            <dd>
+              Their weekly restart was set for the middle of the night. But
+              these cameras count time zones backwards, so their clocks were
+              wrong and all four restarted in the middle of the evening games.
+            </dd>
+            <dt>Cameras that move</dt>
+            <dd>
+              Their view shifts over time, on court 4 almost every day. The
+              software notices, and finds the court again from the cage and the
+              roof.
+            </dd>
+          </dl>
+        </div>
+      </section>
+
+      <section class="row">
+        <h2>Looking after it</h2>
+        <div>
+          <p>
+            Nobody can sit down at the recorder, so everything happens from a
+            distance. Updates are signed, wait until no one is playing, and go
+            back to the old version by themselves if the new one doesn't start.
+            A Telegram bot reports a camera that drops out, a hot processor or a
+            full drive.
+          </p>
+        </div>
+      </section>
+
+      <section class="row">
+        <h2>Parts</h2>
+        <div>
+          <table>
+            <tr>
+              <th scope="row">Cameras</th>
+              <td>
+                4 &times; Reolink RP-PCB8M, 4K, power over the network cable
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Cable</th>
+              <td>300 m roll of outdoor Cat6, crimped by hand</td>
+            </tr>
+            <tr>
+              <th scope="row">Switch</th>
+              <td>TP-Link TL-SG1005P, powers the cameras</td>
+            </tr>
+            <tr>
+              <th scope="row">Recorder</th>
+              <td>HP ProDesk 400 G5 Mini, Core i5, 8 GB, Ubuntu Server</td>
+            </tr>
+            <tr>
+              <th scope="row">Drive</th>
+              <td>WD Purple 4 TB in a USB case, keeps the last week</td>
+            </tr>
+            <tr>
+              <th scope="row">Buttons</th>
+              <td>
+                Sonoff SNZB-01P: one per court for replays, one by the table
+                tennis to call a waiter
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Radio</th>
+              <td>SMLIGHT Zigbee stick, hears all the buttons</td>
+            </tr>
+            <tr>
+              <th scope="row">Waiter clock</th>
+              <td>Ulanzi TC001 pixel clock at the counter, shows who called</td>
+            </tr>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script
+      async
+      src="https://eu.umami.is/script.js"
+      data-website-id="cade49d2-0406-40c2-bae9-c90bfc6da3d4"
+    ></script>
+  </body>
+</html>
